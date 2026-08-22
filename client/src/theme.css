@@ -1,0 +1,43 @@
+/* ==========================================================================
+   CampusConnect Theme & Color Tokens (Standalone Root Style File)
+   Modify these variables to dynamically customize the entire UI aesthetic.
+   ========================================================================== */
+
+:root {
+  /* Brand Primary Colors */
+  --color-primary: #6D1A36;          /* Deep Maroon */
+  --color-primary-dark: #4A1025;     /* Dark Burgundy */
+  --color-primary-light: #8D2447;    /* Lighter Maroon Hover */
+
+  /* Accent Colors */
+  --color-accent: #7C3AED;           /* Royal Violet */
+  --color-accent-hover: #6D28D9;     /* Darker Royal Violet */
+  --color-accent-soft: #EDE9FE;      /* Soft Violet Highlight */
+
+  /* Surface & Background Colors */
+  --color-bg-warm: #FAF9FB;          /* Warm White Background */
+  --color-card: #FFFFFF;             /* Crisp White Surface */
+  --color-card-subtle: #F6F4F8;      /* Secondary Card Surface */
+
+  /* Typography Colors */
+  --color-text-main: #1F1720;        /* Deep Charcoal Text */
+  --color-text-muted: #6B6470;       /* Muted Purple-Gray Text */
+  --color-text-inverse: #FFFFFF;     /* Pure White Text for Dark Elements */
+
+  /* Status Colors */
+  --color-status-success: #10B981;   /* Emerald Success */
+  --color-status-warning: #F59E0B;   /* Amber Warning */
+  --color-status-error: #E11D48;     /* Rose Error */
+
+  /* UI Borders, Glassmorphism & Shadows */
+  --color-border: #E8E4EC;
+  --color-border-hover: #D8D0E0;
+  --color-border-accent: rgba(124, 58, 237, 0.25);
+  
+  --shadow-sm: 0 2px 8px rgba(74, 16, 37, 0.04);
+  --shadow-md: 0 8px 24px rgba(74, 16, 37, 0.08);
+  --shadow-lg: 0 16px 40px rgba(74, 16, 37, 0.12);
+
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}

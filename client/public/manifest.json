@@ -1,0 +1,32 @@
+{
+  "short_name": "CampusConnect",
+  "name": "CampusConnect — Campus Assistance & Item Handoff",
+  "description": "Privacy-Aware Campus Assistance, Peer Support & Verified Item-Handoff Platform",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pwa-192x192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pwa-512x512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#FAF9FB",
+  "theme_color": "#028090",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "categories": ["education", "social", "utilities"],
+  "scope": "/"
+}
